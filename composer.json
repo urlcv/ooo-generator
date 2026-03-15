@@ -1,0 +1,37 @@
+{
+    "name": "urlcv/ooo-generator",
+    "description": "Out-of-Office Generator (Unhinged Edition) — professional, passive-aggressive, and fully feral OOO messages. Frontend-only tool at urlcv.com.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["out-of-office", "ooo", "generator", "humour", "email", "writing", "recruitment"],
+    "homepage": "https://urlcv.com/tools/ooo-generator",
+    "authors": [
+        {
+            "name": "URLCV",
+            "homepage": "https://urlcv.com"
+        }
+    ],
+    "require": {
+        "php": "^8.1"
+    },
+    "suggest": {
+        "illuminate/support": "Required for Laravel integration (Blade views)"
+    },
+    "autoload": {
+        "psr-4": {
+            "URLCV\\OooGenerator\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "URLCV\\OooGenerator\\Laravel\\OooGeneratorServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
